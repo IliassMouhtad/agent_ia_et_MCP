@@ -1,0 +1,19 @@
+# Environnements & secrets
+.env
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Bases vectorielles locales Chroma
+chroma_db/
+chroma_langgraph_db/
+chroma_sav_db/
+**/chroma_*db/
+
+# LangGraph / Jupyter
+.langgraph_api/
+.ipynb_checkpoints/
