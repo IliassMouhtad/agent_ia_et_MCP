@@ -1,0 +1,44 @@
+{
+  "img_px200_01": {
+    "figure_label": "Figure 1",
+    "appareil": "PX-200",
+    "led_color": [
+      255,
+      140,
+      0
+    ],
+    "title": "PX-200 : Voyant ORANGE clignotant",
+    "pictogram": "Goutte d'encre + Triangle alerte (Code E-04)",
+    "description_visuelle": "Photo de l'ecran de la PX-200 montrant un voyant orange clignotant a cote d'un pictogramme de goutte d'encre et d'un triangle d'avertissement (Code E-04 : cartouche d'encre cyan vide ou mal enclenchee).",
+    "manual_source": "manuel_px200.pdf - Section 1 (Figure 1, page 1)",
+    "image_path": "C:\\Users\\user\\Desktop\\agent_ia_et_MCP\\TP_SYNTHESE_SAV\\manuals\\figures\\img_px200_01.png"
+  },
+  "img_px200_02": {
+    "figure_label": "Figure 2",
+    "appareil": "PX-200",
+    "led_color": [
+      220,
+      40,
+      40
+    ],
+    "title": "PX-200 : Voyant ROUGE fixe",
+    "pictogram": "Feuille bloquee dans bac papier (Code E-02)",
+    "description_visuelle": "Photo de l'ecran de la PX-200 montrant un voyant rouge fixe et un pictogramme de feuille coincée (Code E-02 : bourrage papier dans le bac arriere).",
+    "manual_source": "manuel_px200.pdf - Section 2 (Figure 2, page 1)",
+    "image_path": "C:\\Users\\user\\Desktop\\agent_ia_et_MCP\\TP_SYNTHESE_SAV\\manuals\\figures\\img_px200_02.png"
+  },
+  "img_px200_03": {
+    "figure_label": "Figure 3",
+    "appareil": "PX-200",
+    "led_color": [
+      40,
+      120,
+      255
+    ],
+    "title": "PX-200 : Voyant BLEU clignotant",
+    "pictogram": "Ondes Wi-Fi (Mode appairage WPS)",
+    "description_visuelle": "Photo de l'ecran de la PX-200 montrant un voyant bleu clignotant et un pictogramme Wi-Fi (mode appairage reseau WPS actif).",
+    "manual_source": "manuel_px200.pdf - Section 3 (Figure 3, page 1)",
+    "image_path": "C:\\Users\\user\\Desktop\\agent_ia_et_MCP\\TP_SYNTHESE_SAV\\manuals\\figures\\img_px200_03.png"
+  }
+}

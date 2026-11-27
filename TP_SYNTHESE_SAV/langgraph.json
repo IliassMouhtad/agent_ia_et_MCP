@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "sav_orchestrator": "./sav_orchestrator.py:graph"
+  },
+  "env": ".env"
+}
+

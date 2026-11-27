@@ -1,0 +1,32 @@
+{
+  "PX200-0042": {
+    "numero_serie": "PX200-0042",
+    "modele": "Imprimante PX-200",
+    "client": "Societe Atlas Print",
+    "date_achat": "2025-06-15",
+    "fin_garantie": "2027-06-15",
+    "duree_mois": 24,
+    "statut": "SOUS_GARANTIE",
+    "couverture": "Pieces, main-d'oeuvre et tete d'impression (hors consommables)"
+  },
+  "PX200-0010": {
+    "numero_serie": "PX200-0010",
+    "modele": "Imprimante PX-200",
+    "client": "Cabinet Horizon",
+    "date_achat": "2022-03-01",
+    "fin_garantie": "2024-03-01",
+    "duree_mois": 24,
+    "statut": "EXPIREE",
+    "couverture": "Garantie constructeur expiree"
+  },
+  "PX200-0099": {
+    "numero_serie": "PX200-0099",
+    "modele": "Imprimante PX-200 Pro",
+    "client": "ENSET Labo",
+    "date_achat": "2026-01-20",
+    "fin_garantie": "2028-01-20",
+    "duree_mois": 24,
+    "statut": "SOUS_GARANTIE",
+    "couverture": "Garantie etendue sur site J+1"
+  }
+}
